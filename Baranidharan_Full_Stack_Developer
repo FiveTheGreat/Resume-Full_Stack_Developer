@@ -197,11 +197,11 @@
 
         
         \begin{onecolentry}
-           Full-Stack Developer with 2 years of experience in building scalable web applications using React, FastAPI, SQL (MySQL), and AWS. Skilled in frontend development (React, Redux, JavaScript, HTML, CSS) and backend API development with FastAPI and Python. Experienced in REST API integration, and database optimization.
+          Experienced Software Developer (2+ years) who builds complete applications, handling both the front-end (using React and TypeScript) and the robust back-end (using Python and FastAPI). I specialize in designing scalable, real-time systems that ensure live data flow using FastAPI REST endpoints for streaming. I am highly skilled at integrating Generative AI features, including building complex user interfaces that visualize AI Reasoning and Tool Calls.
         \end{onecolentry}
 
     \section{Skills}
-        \vspace{0.2 cm}
+        
          \begin{onecolentry}
             \textbf{Front-End:} HTML, CSS, Javascript, React, Redux, JSX
         \begin{onecolentry}
@@ -216,35 +216,47 @@
             
     \section{Work Experience}
 
+\begin{twocolentry}{
+    Jan 2024 – Present
+}
+    \textbf{Software Developer}, Intechive Systems Pvt.Ltd\end{twocolentry}
+
+\vspace{0.10 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Engineered an AI-powered Chat Application using \textbf{TypeScript}, \textbf{React}, and \textbf{Tailwind CSS}, featuring interactive components that visualize \textbf{AI Reasoning} and automate API mocking.
+        \item Architected a high-performance, hybrid backend using \textbf{FastAPI}, \textbf{WebSockets}, and \textbf{Server-Sent Events (SSE)} to deliver real-time, token-by-token AI streaming and handle complex data flows.
+        \item Streamlined development workflows and ensured rigorous code quality using \textbf{GitLab}, maintaining professional standards for the complex, event-driven architecture.
+    \end{highlights}
+\end{onecolentry}
+    
+       \vspace{0.2 cm}
+        
         \begin{twocolentry}{
-            Jan 2024 – Present
+            Jan 2024 – Apr 2025
         }
             \textbf{Full-Stack Developer}, Vebbox Software Solution\end{twocolentry}
 
-        \vspace{0.10 cm}
-        \begin{onecolentry}
-            \begin{highlights}
-                \item Developed and maintained responsive web applications using React, HTML, CSS, and JavaScript.
-                \item Implemented Redux for efficient state management, improving application performance and maintainability.
-                \item Designed and integrated REST APIs using FastAPI, ensuring seamless data flow between front-end and back-end.
-                \item Optimized UI components and SQL (MySQL) queries to enhance performance and accessibility.
-                \item Developed APIs for AWS services (S3, EC2) to improve cloud-based applications.
-                \item Worked in an Agile environment, participating in sprint planning, code reviews, and debugging critical issues.
-            \end{highlights}
-        \end{onecolentry}
+            \vspace{0.10 cm}
+            \begin{onecolentry}
+                \begin{highlights}
+                    \item Developed responsive web applications using \textbf{React} and \textbf{Redux}, optimizing UI components to enhance application performance and maintainability.
+                    \item Designed scalable \textbf{REST APIs} using \textbf{FastAPI} and \textbf{MySQL}, integrating \textbf{AWS (S3, EC2)} services for robust cloud-based data management.
+                    \item Collaborated in an \textbf{Agile} environment to drive sprint planning, code reviews, and debugging, ensuring seamless integration between frontend and backend systems.
+                \end{highlights}
+            \end{onecolentry}
        \vspace{0.2 cm}
-        \begin{twocolentry}{
-            Aug 2023 – Dec 2023
-        }
-            \textbf{Associate}, First Source Lt \end{twocolentry}
-
-        \vspace{0.10 cm}
-        \begin{onecolentry}
-            \begin{highlights}
-                \item Specialized in creating forms for internal and client-facing processes, ensuring accuracy and user-friendliness to streamline operations
-                \item Provided technical support to resolve software and hardware issues, ensuring minimal downtime for users and improving efficiency.
-            \end{highlights}
-        \end{onecolentry}
+       \begin{twocolentry}{
+        Sep 2023 – Jan 2024
+    }
+        \textbf{Associate}, First Source Lt \end{twocolentry}
+    
+    \vspace{0.10 cm}
+    \begin{onecolentry}
+        \begin{highlights}
+            \item Streamlined operational workflows by designing user-friendly data forms and provided technical support to resolve hardware/software issues, ensuring minimal system downtime.
+        \end{highlights}
+    \end{onecolentry}
         \vspace{0.2 cm}
 
         \begin{twocolentry}{
@@ -255,38 +267,9 @@
         \vspace{0.10 cm}
         \begin{onecolentry}
             \begin{highlights}
-                \item Developed a command-line social network app in Python, featuring user registration, posting, and messaging.
-                \item Created a responsive web interface using HTML, CSS, and Javascript for enhanced user experience.
-                \item Designed and implemented the back-end in Python, utilizing data structures like lists and dictionaries to manage user data.
+                \item Built a responsive social network application utilizing Python data structures for efficient data management, featuring a custom HTML/CSS/JavaScript frontend for real-time user posting and messaging.
             \end{highlights}
         \end{onecolentry}
-
-    \section{Projects}
-        \begin{twocolentry}{
-            % \href{https://github.com/sinaatalay/rendercv}{github.com/name/repo}
-        }
-            \textbf{Finance Management System}\end{twocolentry}
-
-        \vspace{0.10 cm}
-        \begin{onecolentry}
-            \begin{highlights}
-                \item Designed and deployed a Finance Management System with Admin and Collection Agent modules using React.js (Frontend) and FastAPI, SQL (Backend).
-                \item Implemented advanced admin features for user management, group creation, and payment tracking.
-                \item Optimized system architecture for scalability, responsiveness, and seamless frontend-backend integration.
-            \end{highlights}
-        \end{onecolentry}
-          \vspace{0.30 cm}   
-        \textbf{Automated ETL Pipeline for Data Processing}
-        \begin{onecolentry}
-            \begin{highlights}
-                \item Developed and optimized an ETL pipeline to extract, transform, and load data from multiple sources into a
-centralized database
-                \item Utilized SQL, Temporary Data Models (TDM), and data frames for efficient query performance and large-scale
-data processing.
-                \item Stored and managed large datasets in Amazon S3, reducing storage costs and improving retrieval times.
-            \end{highlights}
-        \end{onecolentry}
-   
     \section{Education}
 
         \begin{twocolentry}{
@@ -301,21 +284,18 @@ data processing.
             \text{ B.S.Abdur Rahman Crescent University, (Online/Distance)}
             \end{twocolentry}
         \vspace{0.10 cm}
-        
-
         \begin{twocolentry}{
             June 2020 – May 2023
         }
             \textbf{B.Sc.Computer application \& Mathematics}\end{twocolentry}
-
         \vspace{0.10 cm}
         \begin{twocolentry}{CGPA : 7.025}
             \text{ Sastra Deemed to be University, Kumbakonam}
         \end{twocolentry}
           \section{Certifications}
           \begin{highlights}
+            \item Contributed Open Source Project \hrefWithoutArrow{https://github.com/ag-ui-protocol/ag-ui/pull/399#event-19923659352}{AG-UI}
             \item Python Course Completion Certificate by GUVI
             \item SQL Intermediate Certificate by HackerRank
           \end{highlights}
-          
-    \end{document}
+\end{document}
